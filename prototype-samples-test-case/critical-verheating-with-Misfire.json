@@ -1,0 +1,17 @@
+{
+  "timestamp": "2025-07-25T14:30:00Z",
+  "location": {
+    "lat": 40.7128,
+    "lon": -74.0060,
+    "altitude": 15
+  },
+  "obd_data": {
+    "engine_rpm": 3200,
+    "vehicle_speed": 80,
+    "coolant_temp": 105,
+    "maf": 10.2,
+    "fuel_level": 8,
+    "intake_air_temp": 45,
+    "dtc_codes": ["P0301", "P0117"]
+  }
+}

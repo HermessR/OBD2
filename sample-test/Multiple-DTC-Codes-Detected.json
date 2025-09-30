@@ -1,0 +1,23 @@
+{
+  "timestamp": "2025-07-27T14:00:00Z",
+  "location": {
+    "lat": 51.5074,
+    "lon": -0.1278,
+    "altitude": 35
+  },
+  "obd_data": {
+    "coolant_temp": 88,
+    "intake_map": 48,
+    "rpm": 2200,
+    "vehicle_speed": 50,
+    "intake_air_temp": 26,
+    "maf": 7.8,
+    "throttle_pos": 35,
+    "ambient_air_temp": 24,
+    "acc_pedal_d": 22,
+    "acc_pedal_e": 22,
+    "engine_load": 50,
+    "fuel_level": 25,
+    "dtc_codes": ["P0300", "P0420"]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "timestamp": "2025-07-28T06:20:00Z",
+  "location": {
+    "lat": 39.7392,
+    "lon": -104.9903,
+    "altitude": 1600
+  },
+  "obd_data": {
+    "coolant_temp": 96,
+    "intake_map": 40,
+    "rpm": 3000,
+    "vehicle_speed": 80,
+    "intake_air_temp": 10,
+    "maf": 6.5,
+    "throttle_pos": 50,
+    "ambient_air_temp": 5,
+    "acc_pedal_d": 35,
+    "acc_pedal_e": 36,
+    "engine_load": 70,
+    "fuel_level": 60,
+    "dtc_codes": []
+  }
+}

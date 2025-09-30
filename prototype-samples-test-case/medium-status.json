@@ -1,0 +1,17 @@
+{
+  "timestamp": "2025-07-25T18:45:00Z",
+  "location": {
+    "lat": 34.0522,
+    "lon": -118.2437,
+    "altitude": 90
+  },
+  "obd_data": {
+    "rpm": 2800,
+    "engine_load": 55,
+    "coolant_temp": 89,
+    "fuel_level": 30,
+    "intake_air_temp": 31,
+    "maf": 8.2,
+    "dtc_codes": []
+  }
+}
